@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Football Information Website</title>
+  <meta name="description" content="Football players history, club history, league history website">
+  <style>
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f0f4f7;color:#222;transition: background 0.5s}
+    header{background:#0652DD;color:white;padding:20px;position:sticky;top:0;z-index:1000;box-shadow:0 2px 5px rgba(0,0,0,0.2)}
+    nav a{color:white;margin:0 15px;text-decoration:none;font-weight:bold;transition:color 0.3s}
+    nav a:hover{color:#FFC312}
+    .hero{padding:60px;text-align:center;background:url('https://images.unsplash.com/photo-1561414927-6cb9b2210f6f?auto=format&fit=crop&w=1950&q=80') no-repeat center/cover;color:white;position:relative}
+    .hero::after{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5)}
+    .hero h1,.hero p{position:relative;z-index:1;margin:0}
+    .hero h1{font-size:48px;margin-bottom:10px}
+    .section{padding:30px;max-width:1000px;margin:auto}
+    .card{background:white;padding:20px;border-radius:10px;box-shadow:0 4px 15px rgba(0,0,0,0.15);margin-bottom:20px;transition: transform 0.3s}
+    .card:hover{transform: translateY(-5px)}
+    img{width:100%;border-radius:10px;margin-top:10px}
+    footer{background:#0652DD;color:white;padding:20px;text-align:center;margin-top:30px}
+    button{background:#FFC312;color:#0652DD;border:none;padding:10px 20px;border-radius:8px;font-weight:bold;cursor:pointer;transition: transform 0.3s}
+    button:hover{transform: scale(1.05)}
+    input,textarea{width:100%;padding:10px;margin-top:10px;border-radius:6px;border:1px solid #ccc}
+    h2{color:#0652DD}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+  </style>
+</head>
+<body>
+  <header>
+    <h2>Football Information Hub</h2>
+    <nav>
+      <a href="#players">Players</a>
+      <a href="#clubs">Clubs</a>
+      <a href="#leagues">Leagues</a>
+      <a href="#ethiopia">Ethiopian Football</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to Football Info Hub</h1>
+    <p>Your source for players, club, league history, and Ethiopian football</p>
+  </section>
+
+  <section id="players" class="section">
+    <h2>Legendary Players</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Pelé_2010.JPG" alt="Pele">
+        <h3>Pele</h3>
+        <p>Brazilian forward known as "The King of Football". Won three World Cups.</p>
+      </div>
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/25/Diego_Maradona_1986.jpg" alt="Maradona">
+        <h3>Diego Maradona</h3>
+        <p>Famous for the "Hand of God" goal and incredible dribbling skills.</p>
+      </div>
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Lionel_Messi_20180626.jpg" alt="Messi">
+        <h3>Lionel Messi</h3>
+        <p>Record Ballon d'Or winner and Barcelona legend.</p>
+      </div>
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg" alt="Ronaldo">
+        <h3>Cristiano Ronaldo</h3>
+        <p>Known for power, speed, and goal-scoring records.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="clubs" class="section">
+    <h2>Club History</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" alt="FC Barcelona">
+        <h3>FC Barcelona</h3>
+        <p>Founded in 1899, known for tiki-taka football and La Masia academy.</p>
+      </div>
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg" alt="Real Madrid">
+        <h3>Real Madrid</h3>
+        <p>Founded in 1902, winner of multiple UEFA Champions League titles.</p>
+      </div>
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg" alt="Manchester United">
+        <h3>Manchester United</h3>
+        <p>English club famous for Sir Alex Ferguson era dominance.</p>
+      </div>
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/en/1/1f/FC_Bayern_Munich_logo_%282017%29.svg" alt="Bayern Munich">
+        <h3>Bayern Munich</h3>
+        <p>Germany’s most successful club with many Bundesliga titles.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="leagues" class="section">
+    <h2>League History</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Premier League</h3>
+        <p>England’s top league, founded in 1992, known for intense competition.</p>
+      </div>
+      <div class="card">
+        <h3>La Liga</h3>
+        <p>Spain’s top league, home of Real Madrid and Barcelona.</p>
+      </div>
+      <div class="card">
+        <h3>Serie A</h3>
+        <p>Italy’s league known for tactical style and clubs like Juventus.</p>
+      </div>
+      <div class="card">
+        <h3>Bundesliga</h3>
+        <p>German league famous for attacking football and fan culture.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ethiopia" class="section">
+    <h2>Ethiopian Football</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Ethiopian Premier League</h3>
+        <p>Top league in Ethiopia with clubs like Saint George SC and Fasil Kenema FC.</p>
+      </div>
+      <div class="card">
+        <h3>National Team</h3>
+        <p>The Ethiopia national football team, also called the Walias, has a rich history in African football.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <div class="card">
+      <form>
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Your email" required>
+        <textarea rows="4" placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Football Information Website — All Rights Reserved
+  </footer>
+</body>
+</html>
